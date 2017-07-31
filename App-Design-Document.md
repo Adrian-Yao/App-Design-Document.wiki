@@ -22,13 +22,13 @@ Welcome to the App-Design-Document wiki!
 
 #### Objective
 [explain the goal of the app]
-
+Connecting tennis players off all levels to play with each other, without the cost of expensive coaches.
 #### Audience
 [who is this app targeting?]
-
+Everyone who wants to play tennis with people their level.
 #### Experience
 [how will your users interact with this app?]
-
+So you will fill out a survey about your tennis experience, level, days of commitment, area or club you prefer playing at so on. This is your profile. Then, the app will generate for you people who are compatible and give you their phone number to contact.
 [Back to top ^](#)
 
 ---
