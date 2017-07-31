@@ -37,10 +37,14 @@ So you will fill out a survey about your tennis experience, level, days of commi
 
 #### Screens
 * [list the different screens used in the app]
-
+1. Log in through your email AND phone number.
+2. Fill out a profile detailing your name, age, level of play, and so forth.
+3. Find your match tab
+4. Homescreen
 #### External services
 * [list which APIs or external services will your app use?]
-
+1. Yelp API
+2.
 #### Views, View Controllers, and other Classes
 * Views
   * [list all views you will need]
@@ -59,26 +63,23 @@ So you will fill out a survey about your tennis experience, level, days of commi
 ### MVP Milestones
 [The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
-#### Week 1
-_planning your app_
+
+
+## Week 5
 * [goals for the week]
-
-#### Week 2
-_finishing a usable build_
-* [goals for the week, should be finishing a usable app]
-
-#### Week 3
-* [goals for the week]
-
-#### Week 4
-* [goals for the week, should be finishing all core features]
-
-#### Week 5
-_starting the polish_
-* [goals for the week]
-
+Starting my app on Wednesday. 
+- Prototyping View Controllers and figuring out the steps. 1 Day.
+- log in Page through email and phone number. 1 Day. 
+- Implementing the Profile page into a view controller and the code with it. 1 Day. 
 #### Week 6
-_submitting to the App Store_
 * [goals for the week, should be finishing the polish -- demo day on Saturday!]
+- The "Find your math" tab UI. 1 Day.
+- Homescreen Design. 1 Day.
+- Writing the code that connects the players. 2-3 Days.
+- Using Firebase for authentication.
+ 
+#### Week 7
+
+
 
 [Back to top ^](#)
