@@ -82,7 +82,8 @@ Starting my app on Wednesday.
 - Monday->Wednesday: Finish Implementing code that displays other users data to Notes.
 - Thursday: For the info, make it go to another controller and save. Work on UI.
 - Friday: Profile Photo and other small adjustments. Like the back to profile pic swipes left, not right.
-
+Weekend:
+Design a logo on sketch
 #### Week 8
 -Monday: Work on pre-shipping like writing about, keywords..
 -Tuesday: Ship APP
